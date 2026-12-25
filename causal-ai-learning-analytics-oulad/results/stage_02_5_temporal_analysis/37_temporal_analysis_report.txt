@@ -1,0 +1,77 @@
+======================================================================
+OULAD STAGE 2.5 - TEMPORAL ENGAGEMENT ANALYSIS
+======================================================================
+
+[1] CHECKING INPUT DATABASE
+Daily panel rows: 1,808,119
+Records represented: 10,655,280
+Total clicks: 39,605,099.00
+
+[2] LOADING STUDENT INFORMATION
+Total studentInfo records: 32,593
+
+[3] BUILDING TEMPORAL ENGAGEMENT FEATURES
+Student temporal feature rows: 32,593
+Students without recorded VLE activity: 3,365
+Saved: D:\Casual_AI\open+university+learning+analytics+dataset\outputs\stage_02_5\34_temporal_engagement_features.csv
+
+[4] ANALYSING WEEKLY ENGAGEMENT TRENDS
+Weekly trend rows: 3,447
+Saved: D:\Casual_AI\open+university+learning+analytics+dataset\outputs\stage_02_5\33_weekly_engagement_by_result.csv
+
+[5] COMPARING EARLY AND FULL-COURSE ENGAGEMENT
+final_result  student_count  clicks_first_4_weeks_mean  clicks_first_8_weeks_mean  clicks_first_12_weeks_mean  full_course_clicks_mean  active_days_first_4_weeks_mean  active_days_first_8_weeks_mean  active_days_first_12_weeks_mean  full_course_active_days_mean  clicks_first_4_weeks_median  clicks_first_8_weeks_median  clicks_first_12_weeks_median  full_course_clicks_median  active_days_first_4_weeks_median  active_days_first_8_weeks_median  active_days_first_12_weeks_median  full_course_active_days_median
+ Distinction           3024                 427.226852                 748.572751                  971.804894              2666.758929                       14.200066                       27.658730                        38.238426                    110.042659                        299.0                        508.0                         670.0                     1896.0                              14.0                              27.0                               37.0                           103.0
+        Fail           7052                 176.416478                 286.984118                  343.885281               651.852666                        7.623795                       13.624220                        17.144498                     33.177113                        103.0                        166.0                         197.0                      317.0                               6.0                              11.0                               13.0                            22.0
+        Pass          12361                 317.159291                 556.806731                  706.075965              1921.808753                       12.076612                       23.516139                        31.666127                     87.044495                        217.0                        379.0                         477.0                     1343.0                              11.0                              22.0                               29.0                            78.0
+   Withdrawn          10156                 130.462190                 195.303564                  224.402521               313.950079                        5.488381                        9.031410                        10.812623                     16.288696                         36.0                         51.0                          56.0                       89.0                               3.0                               4.0                                4.0                             7.0
+Saved: D:\Casual_AI\open+university+learning+analytics+dataset\outputs\stage_02_5\35_early_vs_full_engagement.csv
+
+[6] CORRELATION ANALYSIS
+Number of feature pairs examined: 66
+Pairs with absolute correlation >= 0.85: 35
+
+Top 15 correlated feature pairs:
+                feature_1                  feature_2  spearman_correlation  absolute_correlation
+     clicks_first_8_weeks      clicks_first_12_weeks              0.990380              0.990380
+active_days_first_8_weeks active_days_first_12_weeks              0.988857              0.988857
+       full_course_clicks        full_course_records              0.979598              0.979598
+      full_course_records    full_course_active_days              0.976606              0.976606
+     clicks_first_4_weeks       clicks_first_8_weeks              0.967305              0.967305
+active_days_first_4_weeks  active_days_first_8_weeks              0.962023              0.962023
+     clicks_first_4_weeks      clicks_first_12_weeks              0.953763              0.953763
+       full_course_clicks    full_course_active_days              0.945961              0.945961
+  full_course_active_days active_days_first_12_weeks              0.942936              0.942936
+active_days_first_4_weeks active_days_first_12_weeks              0.939639              0.939639
+       full_course_clicks      clicks_first_12_weeks              0.935291              0.935291
+    clicks_first_12_weeks active_days_first_12_weeks              0.934729              0.934729
+     clicks_first_8_weeks  active_days_first_8_weeks              0.930716              0.930716
+      full_course_records active_days_first_12_weeks              0.929570              0.929570
+    clicks_first_12_weeks  active_days_first_8_weeks              0.929302              0.929302
+Saved: D:\Casual_AI\open+university+learning+analytics+dataset\outputs\stage_02_5\36_engagement_feature_correlations.csv
+Saved: D:\Casual_AI\open+university+learning+analytics+dataset\outputs\stage_02_5\38_engagement_correlation_matrix.csv
+
+[7] VALIDATION
+StudentInfo rows: 32,593
+Temporal feature rows: 32,593
+Unique composite keys: 32,593
+Students without activity: 3,365
+Daily panel clicks: 39,605,099.00
+Temporal feature clicks: 39,605,099.00
+Click totals match: True
+Record totals match: True
+Student counts match: True
+Unique keys match: True
+
+OVERALL VALIDATION: PASSED
+
+[8] OUTPUT FILES
+33_weekly_engagement_by_result.csv | 0.34 MB
+34_temporal_engagement_features.csv | 5.42 MB
+35_early_vs_full_engagement.csv | 0.00 MB
+36_engagement_feature_correlations.csv | 0.01 MB
+37_temporal_analysis_report.txt | 0.01 MB
+38_engagement_correlation_matrix.csv | 0.00 MB
+
+Total execution time: 0.40 minutes
+======================================================================
