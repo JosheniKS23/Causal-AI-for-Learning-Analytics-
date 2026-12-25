@@ -1,0 +1,12 @@
+variable_1,variable_2,endpoint_at_variable_1,endpoint_at_variable_2
+school,age,TAIL,ARROW
+school,address,TAIL,TAIL
+sex,studytime,TAIL,TAIL
+age,failures,ARROW,TAIL
+age,schoolsup,ARROW,TAIL
+Medu,Fedu,TAIL,TAIL
+famsup,paid,TAIL,TAIL
+absences,G3,TAIL,ARROW
+G1,G2,TAIL,ARROW
+G1,G3,TAIL,ARROW
+G2,G3,ARROW,TAIL
