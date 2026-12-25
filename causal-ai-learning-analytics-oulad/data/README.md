@@ -1,25 +1,11 @@
 
-# OULAD Dataset
+# Dataset access
 
-The original OULAD dataset is not included in this repository
-because of its size.
+The original OULAD CSV files are not included in this repository because the raw interaction table is large.
 
-Dataset source:
+Download the dataset from the official Open University Learning Analytics Dataset page:
 https://analyse.kmi.open.ac.uk/open-dataset
 
-The project uses the seven original OULAD CSV files.
+The project uses `assessments.csv`, `courses.csv`, `studentAssessment.csv`, `studentInfo.csv`, `studentRegistration.csv`, `studentVle.csv` and `vle.csv`.
 
-## Large intermediate files
-
-The following generated files are retained locally and are
-not included in GitHub:
-
-- 28_daily_engagement_panel.csv
-- 29_weekly_engagement_panel.csv
-- stage_2_4_working.db
-
-These files were generated during engagement feature engineering.
-
-Their exclusion does not mean that the corresponding analysis
-was skipped. The repository contains the relevant reports and
-selected downstream feature outputs.
+Large generated daily/weekly panels and the intermediate SQLite database are also retained locally rather than committed to GitHub. Their exclusion is a repository-size decision, not an indication that the analyses were skipped.
