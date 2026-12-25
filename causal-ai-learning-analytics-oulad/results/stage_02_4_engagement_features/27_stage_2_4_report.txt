@@ -1,0 +1,17 @@
+OULAD STAGE 2.4 - FINAL REPORT
+============================================================
+Daily panel rows: 1,808,119
+Records represented: 10,655,280
+Click total: 39,605,099.00
+Unmatched student rows: 0
+Record total matches: True
+Click total matches: True
+OVERALL VALIDATION: PASSED
+
+
+ZERO-ACTIVITY STUDENT CORRECTION
+=======================================================
+Total student records: 32,593
+Students with VLE activity: 29,228
+Students without VLE activity: 3,365
+Updated summary includes all studentInfo records.
