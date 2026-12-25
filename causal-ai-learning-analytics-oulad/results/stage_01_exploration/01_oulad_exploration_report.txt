@@ -1,0 +1,335 @@
+===========================================================================
+       OPEN UNIVERSITY LEARNING ANALYTICS DATASET
+                 DATASET EXPLORATION
+===========================================================================
+
+Exploration started: 2026-12-24 20:22:10.043578
+Dataset directory: D:\Casual_AI\open+university+learning+analytics+dataset
+Output directory: D:\Casual_AI\open+university+learning+analytics+dataset\outputs
+
+===========================================================================
+1. DATASET FILE VERIFICATION
+===========================================================================
+[FOUND] courses.csv | Size: 0.00 MB
+[FOUND] assessments.csv | Size: 0.01 MB
+[FOUND] studentAssessment.csv | Size: 5.43 MB
+[FOUND] studentInfo.csv | Size: 3.30 MB
+[FOUND] studentRegistration.csv | Size: 1.08 MB
+[FOUND] studentVle.csv | Size: 432.81 MB
+[FOUND] vle.csv | Size: 0.26 MB
+
+===========================================================================
+2. TABLE-WISE EXPLORATION
+===========================================================================
+
+---------------------------------------------------------------------------
+TABLE: courses.csv
+---------------------------------------------------------------------------
+
+Columns:
+  - code_module
+  - code_presentation
+  - module_presentation_length
+
+First 5 records:
+code_module code_presentation  module_presentation_length
+        AAA             2013J                         268
+        AAA             2014J                         269
+        BBB             2013J                         268
+        BBB             2014J                         262
+        BBB             2013B                         240
+
+Total rows: 22
+Total columns: 3
+Total cells: 66
+
+Column data types:
+  code_module: object
+  code_presentation: object
+  module_presentation_length: int64
+
+Missing value analysis:
+  code_module: 0 (0.00%)
+  code_presentation: 0 (0.00%)
+  module_presentation_length: 0 (0.00%)
+
+---------------------------------------------------------------------------
+TABLE: assessments.csv
+---------------------------------------------------------------------------
+
+Columns:
+  - code_module
+  - code_presentation
+  - id_assessment
+  - assessment_type
+  - date
+  - weight
+
+First 5 records:
+code_module code_presentation  id_assessment assessment_type  date  weight
+        AAA             2013J           1752             TMA  19.0    10.0
+        AAA             2013J           1753             TMA  54.0    20.0
+        AAA             2013J           1754             TMA 117.0    20.0
+        AAA             2013J           1755             TMA 166.0    20.0
+        AAA             2013J           1756             TMA 215.0    30.0
+
+Total rows: 206
+Total columns: 6
+Total cells: 1,236
+
+Column data types:
+  code_module: object
+  code_presentation: object
+  id_assessment: int64
+  assessment_type: object
+  date: float64
+  weight: float64
+
+Missing value analysis:
+  code_module: 0 (0.00%)
+  code_presentation: 0 (0.00%)
+  id_assessment: 0 (0.00%)
+  assessment_type: 0 (0.00%)
+  date: 11 (5.34%)
+  weight: 0 (0.00%)
+
+---------------------------------------------------------------------------
+TABLE: studentAssessment.csv
+---------------------------------------------------------------------------
+
+Columns:
+  - id_assessment
+  - id_student
+  - date_submitted
+  - is_banked
+  - score
+
+First 5 records:
+ id_assessment  id_student  date_submitted  is_banked  score
+          1752       11391              18          0   78.0
+          1752       28400              22          0   70.0
+          1752       31604              17          0   72.0
+          1752       32885              26          0   69.0
+          1752       38053              19          0   79.0
+
+Total rows: 173,912
+Total columns: 5
+Total cells: 869,560
+
+Column data types:
+  id_assessment: int64
+  id_student: int64
+  date_submitted: int64
+  is_banked: int64
+  score: float64
+
+Missing value analysis:
+  id_assessment: 0 (0.00%)
+  id_student: 0 (0.00%)
+  date_submitted: 0 (0.00%)
+  is_banked: 0 (0.00%)
+  score: 173 (0.10%)
+
+---------------------------------------------------------------------------
+TABLE: studentInfo.csv
+---------------------------------------------------------------------------
+
+Columns:
+  - code_module
+  - code_presentation
+  - id_student
+  - gender
+  - region
+  - highest_education
+  - imd_band
+  - age_band
+  - num_of_prev_attempts
+  - studied_credits
+  - disability
+  - final_result
+
+First 5 records:
+code_module code_presentation  id_student gender               region     highest_education imd_band age_band  num_of_prev_attempts  studied_credits disability final_result
+        AAA             2013J       11391      M  East Anglian Region      HE Qualification  90-100%     55<=                     0              240          N         Pass
+        AAA             2013J       28400      F             Scotland      HE Qualification   20-30%    35-55                     0               60          N         Pass
+        AAA             2013J       30268      F North Western Region A Level or Equivalent   30-40%    35-55                     0               60          Y    Withdrawn
+        AAA             2013J       31604      F    South East Region A Level or Equivalent   50-60%    35-55                     0               60          N         Pass
+        AAA             2013J       32885      F West Midlands Region    Lower Than A Level   50-60%     0-35                     0               60          N         Pass
+
+Total rows: 32,593
+Total columns: 12
+Total cells: 391,116
+
+Column data types:
+  code_module: object
+  code_presentation: object
+  id_student: int64
+  gender: object
+  region: object
+  highest_education: object
+  imd_band: object
+  age_band: object
+  num_of_prev_attempts: int64
+  studied_credits: int64
+  disability: object
+  final_result: object
+
+Missing value analysis:
+  code_module: 0 (0.00%)
+  code_presentation: 0 (0.00%)
+  id_student: 0 (0.00%)
+  gender: 0 (0.00%)
+  region: 0 (0.00%)
+  highest_education: 0 (0.00%)
+  imd_band: 1,111 (3.41%)
+  age_band: 0 (0.00%)
+  num_of_prev_attempts: 0 (0.00%)
+  studied_credits: 0 (0.00%)
+  disability: 0 (0.00%)
+  final_result: 0 (0.00%)
+
+---------------------------------------------------------------------------
+TABLE: studentRegistration.csv
+---------------------------------------------------------------------------
+
+Columns:
+  - code_module
+  - code_presentation
+  - id_student
+  - date_registration
+  - date_unregistration
+
+First 5 records:
+code_module code_presentation  id_student  date_registration  date_unregistration
+        AAA             2013J       11391             -159.0                  NaN
+        AAA             2013J       28400              -53.0                  NaN
+        AAA             2013J       30268              -92.0                 12.0
+        AAA             2013J       31604              -52.0                  NaN
+        AAA             2013J       32885             -176.0                  NaN
+
+Total rows: 32,593
+Total columns: 5
+Total cells: 162,965
+
+Column data types:
+  code_module: object
+  code_presentation: object
+  id_student: int64
+  date_registration: float64
+  date_unregistration: float64
+
+Missing value analysis:
+  code_module: 0 (0.00%)
+  code_presentation: 0 (0.00%)
+  id_student: 0 (0.00%)
+  date_registration: 45 (0.14%)
+  date_unregistration: 22,521 (69.10%)
+
+---------------------------------------------------------------------------
+TABLE: studentVle.csv
+---------------------------------------------------------------------------
+
+Columns:
+  - code_module
+  - code_presentation
+  - id_student
+  - id_site
+  - date
+  - sum_click
+
+First 5 records:
+code_module code_presentation  id_student  id_site  date  sum_click
+        AAA             2013J       28400   546652   -10          4
+        AAA             2013J       28400   546652   -10          1
+        AAA             2013J       28400   546652   -10          1
+        AAA             2013J       28400   546614   -10         11
+        AAA             2013J       28400   546714   -10          1
+
+Total rows: 10,655,280
+Total columns: 6
+Total cells: 63,931,680
+
+Column data types:
+  code_module: object
+  code_presentation: object
+  id_student: int64
+  id_site: int64
+  date: int64
+  sum_click: int64
+
+Missing value analysis:
+  code_module: 0 (0.00%)
+  code_presentation: 0 (0.00%)
+  id_student: 0 (0.00%)
+  id_site: 0 (0.00%)
+  date: 0 (0.00%)
+  sum_click: 0 (0.00%)
+
+---------------------------------------------------------------------------
+TABLE: vle.csv
+---------------------------------------------------------------------------
+
+Columns:
+  - id_site
+  - code_module
+  - code_presentation
+  - activity_type
+  - week_from
+  - week_to
+
+First 5 records:
+ id_site code_module code_presentation activity_type  week_from  week_to
+  546943         AAA             2013J      resource        NaN      NaN
+  546712         AAA             2013J     oucontent        NaN      NaN
+  546998         AAA             2013J      resource        NaN      NaN
+  546888         AAA             2013J           url        NaN      NaN
+  547035         AAA             2013J      resource        NaN      NaN
+
+Total rows: 6,364
+Total columns: 6
+Total cells: 38,184
+
+Column data types:
+  id_site: int64
+  code_module: object
+  code_presentation: object
+  activity_type: object
+  week_from: float64
+  week_to: float64
+
+Missing value analysis:
+  id_site: 0 (0.00%)
+  code_module: 0 (0.00%)
+  code_presentation: 0 (0.00%)
+  activity_type: 0 (0.00%)
+  week_from: 5,243 (82.39%)
+  week_to: 5,243 (82.39%)
+
+===========================================================================
+3. OVERALL DATASET SUMMARY
+===========================================================================
+             table_name     rows  columns  total_cells  missing_values
+            courses.csv       22        3           66               0
+        assessments.csv      206        6         1236              11
+  studentAssessment.csv   173912        5       869560             173
+        studentInfo.csv    32593       12       391116            1111
+studentRegistration.csv    32593        5       162965           22566
+         studentVle.csv 10655280        6     63931680               0
+                vle.csv     6364        6        38184           10486
+
+Total records across all tables: 10,900,970
+Total number of tables: 7
+
+===========================================================================
+4. OUTPUT FILES GENERATED
+===========================================================================
+1. D:\Casual_AI\open+university+learning+analytics+dataset\outputs\01_oulad_exploration_report.txt
+2. D:\Casual_AI\open+university+learning+analytics+dataset\outputs\01_table_summary.csv
+3. D:\Casual_AI\open+university+learning+analytics+dataset\outputs\02_column_schema.csv
+4. D:\Casual_AI\open+university+learning+analytics+dataset\outputs\03_missing_values.csv
+
+Exploration completed: 2026-12-24 20:22:18.021321
+
+===========================================================================
+             STAGE 1 COMPLETED SUCCESSFULLY
+===========================================================================
