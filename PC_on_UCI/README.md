@@ -83,4 +83,3 @@ This is a preliminary warm-up experiment. OULAD remains the primary dataset for 
 ## References
 
 See the references section in the accompanying technical report.
-:::
