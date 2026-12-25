@@ -1,0 +1,8 @@
+table_name,rows,columns,total_cells,missing_values
+courses.csv,22,3,66,0
+assessments.csv,206,6,1236,11
+studentAssessment.csv,173912,5,869560,173
+studentInfo.csv,32593,12,391116,1111
+studentRegistration.csv,32593,5,162965,22566
+studentVle.csv,10655280,6,63931680,0
+vle.csv,6364,6,38184,10486
