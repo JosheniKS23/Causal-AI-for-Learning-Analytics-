@@ -1,0 +1,12 @@
+variable_1,variable_2,present_alpha_0_05,orientation_alpha_0_05,present_alpha_0_01,orientation_alpha_0_01,present_alpha_0_1,orientation_alpha_0_1,present_in_all_three
+Fedu,Medu,True,TAIL-TAIL,True,TAIL-TAIL,True,TAIL-TAIL,True
+G1,G2,True,TAIL-ARROW,True,TAIL-ARROW,True,TAIL-ARROW,True
+G1,G3,True,TAIL-ARROW,True,TAIL-ARROW,True,TAIL-ARROW,True
+G2,G3,True,ARROW-TAIL,True,ARROW-TAIL,True,ARROW-TAIL,True
+G3,absences,True,TAIL-ARROW,True,TAIL-ARROW,True,TAIL-ARROW,True
+address,school,True,TAIL-TAIL,True,TAIL-TAIL,True,TAIL-TAIL,True
+age,failures,True,ARROW-TAIL,True,ARROW-TAIL,True,ARROW-TAIL,True
+age,school,True,TAIL-ARROW,True,TAIL-ARROW,True,TAIL-ARROW,True
+age,schoolsup,True,ARROW-TAIL,False,ABSENT,True,ARROW-TAIL,False
+famsup,paid,True,TAIL-TAIL,True,TAIL-TAIL,True,TAIL-TAIL,True
+sex,studytime,True,TAIL-TAIL,True,TAIL-TAIL,True,TAIL-TAIL,True
