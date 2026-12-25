@@ -1,0 +1,8 @@
+relationship,source_key,target_key,unique_source_keys,matched_keys,unmatched_keys,match_percentage,status
+assessments -> courses,"code_module, code_presentation","code_module, code_presentation",22,22,0,100.0,PASS
+studentInfo -> courses,"code_module, code_presentation","code_module, code_presentation",22,22,0,100.0,PASS
+studentRegistration -> courses,"code_module, code_presentation","code_module, code_presentation",22,22,0,100.0,PASS
+studentAssessment -> assessments,id_assessment,id_assessment,188,188,0,100.0,PASS
+studentAssessment -> studentInfo,id_student,id_student,23369,23369,0,100.0,PASS
+studentVle -> studentInfo,"code_module, code_presentation, id_student","code_module, code_presentation, id_student",Not calculated,10655280,0,100.0,PASS
+studentVle -> vle,"code_module, code_presentation, id_site","code_module, code_presentation, id_site",Not calculated,10655280,0,100.0,PASS

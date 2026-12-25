@@ -1,0 +1,7 @@
+table,key_columns,total_records,unique_keys,duplicate_records,status
+courses,"code_module, code_presentation",22,22,0,UNIQUE
+assessments,id_assessment,206,206,0,UNIQUE
+studentAssessment,"id_assessment, id_student",173912,173912,0,UNIQUE
+studentInfo,"code_module, code_presentation, id_student",32593,32593,0,UNIQUE
+studentRegistration,"code_module, code_presentation, id_student",32593,32593,0,UNIQUE
+vle,"id_site, code_module, code_presentation",6364,6364,0,UNIQUE
